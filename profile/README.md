@@ -1,16 +1,57 @@
 # Local Studio
 
-**Privacy-first browser tools for working with files on your own device.**
+**Free browser tools for working with files on your own device.**
 
-Local Studio is an independent software project that builds practical tools for documents, spreadsheets, databases, images, and everyday file work. Our offline tools process the files you choose directly in your browser. Many are available as standalone HTML downloads that you can open without an account or installation.
+Open, query, design, visualize and convert database files with Local Studio. The two released database apps are available as standalone HTML files for offline use.
 
-We build with standard web technologies so you can inspect how the tools work. Follow this organization for new repositories as we publish them.
+[Database Guides](https://localstudiodownload.github.io/) · [Database File Viewers](https://localstudiodownload.github.io/database-viewers/) · [All Local Studio Tools](https://localstudio.download)
 
-## Explore Local Studio
+## Database Visualizer
 
-- [Browse the Tools](https://localstudio.download)
-- [About Local Studio](https://localstudio.download/about)
+Follow keys and relationships on an interactive schema map. Open live table and query panels alongside the diagram and save reusable maps.
+
+[Official Website](https://databasevisualizer.com/) · [Visualizer Guide](https://localstudiodownload.github.io/database-visualizer/)
+
+[![Northwind SQL Server schema and related application components in Database Visualizer](https://localstudiodownload.github.io/media/northwind-map.webp)](https://localstudiodownload.github.io/database-schema-visualization/)
+
+## Local Database Studio
+
+Browse table records, run supported read queries, design database objects and export to compatible destinations. The export workflow helps you review which objects carry over.
+
+[Official Website](https://localdatabasestudio.com/) · [Studio Workflow Guide](https://localstudiodownload.github.io/local-database-studio/)
+
+[![Visual query designer with three related Harborline Supply tables](https://localstudiodownload.github.io/media/studio-query-designer.jpg)](https://localstudiodownload.github.io/database-design/)
+
+### Five Million SQLite Orders
+
+In three offline Edge sessions on December 6, the 731 MiB SQLite test file opened in **619–700 ms**. Median reader time for a 50-row page was **1.0 ms**, and median seek-to-grid update was **45.1 ms**. [Benchmark Method and Raw Timing Data](https://localstudiodownload.github.io/benchmarks/)
+
+[![Local Database Studio showing the final page through SQLite order 5,000,000](https://localstudiodownload.github.io/media/studio-sqlite-five-million-orders.jpg)](https://localstudiodownload.github.io/benchmarks/)
+
+## Database Compatibility
+
+| Database Engine | Common Inputs |
+| --- | --- |
+| [Microsoft SQL Server](https://localstudiodownload.github.io/sql-server/) | MDF, BAK, BACPAC, DACPAC |
+| [SQLite](https://localstudiodownload.github.io/sqlite/) | SQLite, SQLite3, DB |
+| [PostgreSQL](https://localstudiodownload.github.io/postgresql/) | Plain SQL dumps |
+| [MySQL](https://localstudiodownload.github.io/mysql/) | SQL dumps |
+| [MariaDB](https://localstudiodownload.github.io/mariadb/) | SQL dumps |
+| [Oracle Database](https://localstudiodownload.github.io/oracle/) | SQL and DDL scripts |
+| [Microsoft Access](https://localstudiodownload.github.io/microsoft-access/) | MDB, ACCDB |
+| [DuckDB](https://localstudiodownload.github.io/duckdb/) | DuckDB, Parquet |
+| [MongoDB](https://localstudiodownload.github.io/mongodb/) | BSON, Extended JSON |
+
+The workspace also opens [CSV and TSV](https://localstudiodownload.github.io/csv/), [JSON and JSON Lines](https://localstudiodownload.github.io/json/) and [Excel XLSX](https://localstudiodownload.github.io/excel/). See each guide for format limits.
+
+## JSON Visualizer
+
+The standalone JSON Visualizer is in development. Local Database Studio already has a [JSON file workflow](https://localstudiodownload.github.io/json/) for viewing and working with supported JSON files.
+
+## Local Studio and the Open Technology Movement
+
+We build privacy-first tools for documents, spreadsheets, databases, images and everyday file work. Our offline tools process the files you choose directly in your browser. [About Local Studio](https://localstudio.download/about) · [Offline Workflows](https://localstudiodownload.github.io/privacy-and-security/) · [Open Technology Movement](https://opentechnologymovement.org/)
 
 ## Get in Touch
 
-Email [localstudio.download@proton.me](mailto:localstudio.download@proton.me) for tool support, feature requests, privacy questions, or licensing inquiries. If you’re reporting a bug, include the tool name, your browser and operating system, and what you did before the problem appeared. [Contact Local Studio](https://localstudio.download/contact)
+Email [localstudio.download@proton.me](mailto:localstudio.download@proton.me) for tool support, feature requests, privacy questions or licensing inquiries. For a bug report, include the tool, browser, operating system and what you did before the problem appeared. [Contact Local Studio](https://localstudio.download/contact)
