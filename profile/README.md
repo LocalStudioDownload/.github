@@ -2,7 +2,7 @@
 
 **Free browser tools for working with files on your own device.**
 
-Open, query, design, visualize and convert database files with Local Studio. The two released database apps are available as standalone HTML files for offline use.
+Open, query, design, visualize and convert database files with Local Studio. The database and JSON apps are available as standalone HTML files for offline use.
 
 [Database Guides](https://localstudiodownload.github.io/) · [Database File Viewers](https://localstudiodownload.github.io/database-viewers/) · [All Local Studio Tools](https://localstudio.download)
 
@@ -46,7 +46,9 @@ The workspace also opens [CSV and TSV](https://localstudiodownload.github.io/csv
 
 ## JSON Visualizer
 
-The standalone JSON Visualizer is in development. Local Database Studio already has a [JSON file workflow](https://localstudiodownload.github.io/json/) for viewing and working with supported JSON files.
+Open nested JSON as an editable grid or an interactive map. JSON Visualizer finds records in JSON, JSON Lines, NDJSON, and gzip files and works offline.
+
+[Repository](https://github.com/LocalStudioDownload/json-visualizer-app) · [Official Website](https://jsonvisualizer.app/) · [Product Showcase](https://localstudiodownload.github.io/json-visualizer-app/) · [JSON File Guide](https://localstudiodownload.github.io/json/)
 
 ## Local Studio and the Open Technology Movement
 
