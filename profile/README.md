@@ -10,15 +10,15 @@ Open, query, design, visualize and convert database files with Local Studio. The
 
 Follow keys and relationships on an interactive schema map. Open live table and query panels alongside the diagram and save reusable maps.
 
-[Official Website](https://databasevisualizer.com/) · [Visualizer Guide](https://localstudiodownload.github.io/database-visualizer/)
+[Repository](https://github.com/LocalStudioDownload/database-visualizer-app) · [Official Website](https://databasevisualizer.com/) · [Visualizer Guide](https://localstudiodownload.github.io/database-visualizer/)
 
-[![Northwind SQL Server schema and related application components in Database Visualizer](https://localstudiodownload.github.io/media/northwind-map.webp)](https://localstudiodownload.github.io/database-schema-visualization/)
+[![Database Visualizer showing the built-in Harborline Supply schema map](https://localstudiodownload.github.io/database-visualizer-app/media/harborline-schema.jpg)](https://localstudiodownload.github.io/database-visualizer-app/)
 
 ## Local Database Studio
 
 Browse table records, run supported read queries, design database objects and export to compatible destinations. The export workflow helps you review which objects carry over.
 
-[Official Website](https://localdatabasestudio.com/) · [Studio Workflow Guide](https://localstudiodownload.github.io/local-database-studio/)
+[Repository](https://github.com/LocalStudioDownload/local-database-studio-app) · [Official Website](https://localdatabasestudio.com/) · [Studio Workflow Guide](https://localstudiodownload.github.io/local-database-studio/)
 
 [![Visual query designer with three related Harborline Supply tables](https://localstudiodownload.github.io/media/studio-query-designer.jpg)](https://localstudiodownload.github.io/database-design/)
 
